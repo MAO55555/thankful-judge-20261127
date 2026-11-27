@@ -2,10 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const sentences: string[] = [
-  "Every pair, you choose one and let the other go.",
-  "The one you let go was still read in full.",
-  "You gave it the same careful look before you set it down.",
-  "Thank you for that — for treating them both well, even the one that does not win."
+  "Last October I put thirty tulip bulbs along the fence, each one the depth of my hand in soft ground.",
+  "They have been under the soil all winter.",
+  "This morning the first green tips are through — three inches, leaning south.",
+  "I will not be here when they open.",
+  "Thank you for seeing them."
 ];
 
 const text: string = sentences.join(" ");
